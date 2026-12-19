@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #111827;
+  color: #f9fafb;
+}
+
+.app {
+  max-width: 850px;
+  margin: 40px auto;
+  padding: 25px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+header h1 {
+  font-size: 38px;
+  color: #a78bfa;
+  margin-bottom: 10px;
+}
+
+header p {
+  color: #9ca3af;
+}
+
+.note-form {
+  background: #1f2937;
+  padding: 25px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #374151;
+  border-radius: 8px;
+  background: #111827;
+  color: white;
+  font-size: 15px;
+  outline: none;
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+button {
+  padding: 11px 20px;
+  border: none;
+  border-radius: 7px;
+  background: #8b5cf6;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #7c3aed;
+}
+
+.notes-section h2 {
+  margin: 20px 0;
+  color: #c4b5fd;
+}
+
+.search {
+  margin-bottom: 10px;
+}
+
+.notes-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.note-card {
+  background: #1f2937;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #374151;
+  overflow-wrap: anywhere;
+}
+
+.note-card h3 {
+  color: #c4b5fd;
+  margin-bottom: 12px;
+}
+
+.note-card p {
+  color: #d1d5db;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.actions button:last-child {
+  background: #dc2626;
+}
+
+.empty {
+  color: #9ca3af;
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 600px) {
+  .app {
+    margin: 15px auto;
+    padding: 15px;
+  }
+
+  header h1 {
+    font-size: 30px;
+  }
+}
